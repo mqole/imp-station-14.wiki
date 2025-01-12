@@ -1,0 +1,1 @@
+_Content contributed to this repository after and including commit 7210960b2b30e17aa001f4e35a5d0f80ca548e53 (15 August 2024 17:02:49 UTC) is licensed under the GNU Affero General Public License version 3.0 unless otherwise stated. See [LICENSE-AGPLv3](https://github.com/mqole/imp-station-14/blob/master/LICENSE-AGPLv3.TXT)._
